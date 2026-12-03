@@ -1,0 +1,7 @@
+<img width="920" height="254" alt="Знімок екрана 2026-12-03 090239" src="https://github.com/user-attachments/assets/001b3395-0d34-4264-84fb-202cdb863279" />
+<img width="919" height="148" alt="Знімок екрана 2026-12-03 090254" src="https://github.com/user-attachments/assets/b7f516a0-98ed-4ddd-a8a4-22dbd9dbe87e" />
+<img width="852" height="70" alt="Знімок екрана 2026-12-03 084224" src="https://github.com/user-attachments/assets/1e1ddea3-770d-40b8-ab34-1b81e565dcff" />
+<img width="1336" height="718" alt="Знімок екрана 2026-12-03 085700" src="https://github.com/user-attachments/assets/0a17c422-22e4-4607-9414-88f82fd61ca6" />
+<img width="1335" height="705" alt="Знімок екрана 2026-12-03 085722" src="https://github.com/user-attachments/assets/19431789-93b4-4be7-8125-42129d86c663" />
+<img width="1332" height="705" alt="Знімок екрана 2026-12-03 085742" src="https://github.com/user-attachments/assets/95fa3ddb-e0d8-48c9-b6e1-54d3c0b23ae2" />
+Висновок: Під час виконання роботи було створено додаток у середовищі C++/CLI (Windows Forms) для роботи зі стеком цілих чисел за принципом LIFO. Було реалізовано додавання елементів до стека з контролем заданого розміру та виведенням їх у ListBox, видалення верхнього елемента з оновленням списку, а також обчислення кількості однозначних чисел серед елементів стека з виведенням результату у вікні повідомлення. У результаті закріплено практичні навички роботи з колекцією Stack<T> та елементами графічного інтерфейсу користувача.
